@@ -19,3 +19,10 @@ class MyGridLayout(GridLayout):
         self.add_widget(Label(text="y= "))
         self.text_input_y = TextInput(multiline=False)
         self.add_widget(self.text_input_y)
+
+        class MyApp(App):
+            def build(self):
+                return MyBoxLayout()
+
+        if name == 'main':
+            MyApp().run()
